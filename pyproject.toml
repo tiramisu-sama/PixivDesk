@@ -1,0 +1,47 @@
+[project]
+name = "pixivdesk"
+version = "1.0.0"
+description = "macOS 上的 Pixiv 小说本地下载桌面客户端（非官方）"
+readme = "README.md"
+requires-python = ">=3.13"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+authors = [{ name = "tiramisu-sama" }]
+keywords = ["pixiv", "novel", "downloader", "macos", "pyside6"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: MacOS X",
+    "Intended Audience :: End Users/Desktop",
+    "Natural Language :: Chinese (Simplified)",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "PySide6>=6.6",
+    "requests>=2.31",
+]
+
+[project.urls]
+Homepage = "https://github.com/tiramisu-sama/PixivDesk"
+Issues = "https://github.com/tiramisu-sama/PixivDesk/issues"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+build = [
+    "pyinstaller>=6.22",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["pixivdesk*"]

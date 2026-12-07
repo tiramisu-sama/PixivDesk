@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 系统
+.DS_Store
+
+# 敏感凭据（严禁提交任何 Cookie / 下载产物）
+pixiv_cookie.txt
+*.cookie
+
+# 本地运行产物与私有文件（不提交）
+*.log
+*.ips
+.env
+.env.*
+config.json
+*.app
+.idea/
+.vscode/
